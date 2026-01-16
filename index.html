@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monblan Project | Dashboard</title>
+    <meta name="description" content="Monblan Project dashboard with responsive grid and list views, and advanced date filtering.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="bg-decoration">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo-section">
+                <img src="/Group 1.svg" alt="Monblan Logo" id="main-logo" class="logo">
+            </div>
+            <div class="profile-section">
+                <div class="profile-header">
+                    <h1 class="account-name">monblanproject</h1>
+                    <button class="btn-start">Start on 17-02-2016</button>
+                </div>
+                <div class="profile-stats">
+                    <div class="stat-item"><span class="stat-value">870</span> <span class="stat-label">posts</span></div>
+                    <div class="stat-item"><span class="stat-value">11,787</span> <span class="stat-label">followers</span></div>
+                    <div class="stat-item"><span class="stat-value">112</span> <span class="stat-label">following</span></div>
+                </div>
+                <div class="filters-section">
+                    <div class="date-filter">
+                        <label>Date</label>
+                        <div class="input-wrapper">
+                            <input type="text" id="date-from" placeholder="from" autocomplete="off">
+                            <span class="icon-clear" id="clear-from"></span>
+                            <span class="icon-calendar"></span>
+                        </div>
+                        <div class="input-wrapper">
+                            <input type="text" id="date-to" placeholder="to" autocomplete="off">
+                            <span class="icon-clear" id="clear-to"></span>
+                            <span class="icon-calendar"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="view-controls">
+            <button id="view-grid" class="view-btn active" title="Grid View">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h4v4H4V4zm6 0h4v4h-4V4zm6 0h4v4h-4V4zM4 10h4v4H4v-4zm6 0h4v4h-4v-4zm6 0h4v4h-4v-4zM4 16h4v4H4v-4zm6 0h4v4h-4v-4zm6 0h4v4h-4v-4z"/></svg>
+            </button>
+            <button id="view-list" class="view-btn" title="List View">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M4 6h16v2H4V6zm0 5h16v2H4v-2zm0 5h16v2H4v-2z"/></svg>
+            </button>
+        </div>
+
+        <div id="content-display" class="grid-view">
+        </div>
+
+        <div class="load-more-section">
+            <button id="load-more" class="btn-load-more">LOAD MORE</button>
+        </div>
+    </main>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
