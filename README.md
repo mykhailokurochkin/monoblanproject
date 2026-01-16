@@ -2,7 +2,8 @@
 
 A premium, responsive dashboard for managing and viewing social media posts. This project was built as a technical assignment for **WEBSPARK**, focusing on pixel-perfect UI, dynamic interactions, and advanced filtering.
 
-![Preview](https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&h=400&fit=crop)
+## 🔗 Live Demo
+Check out the live version here: **[monoblanproject.vercel.app](https://monoblanproject.vercel.app/)**
 
 ## ✨ Features
 
