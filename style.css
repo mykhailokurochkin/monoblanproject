@@ -268,7 +268,7 @@ body {
 }
 
 .card:hover {
-  transform: translateY(-50px);
+  transform: translateY(-6px);
 }
 
 .card-img {
